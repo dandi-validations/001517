@@ -1,0 +1,252 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-26 13:38:44,186 [    INFO] Validating 220 files
+2026-12-26 13:38:55,791 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:38:55,844 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:38:55,995 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:38:56,295 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:38:56,557 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:38:56,789 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:38:56,959 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:38:56,987 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:38:57,428 [    INFO] [1/220] sub-CHO-20250122-c1/sub-CHO-20250122-c1_obj-1i73c49_image.nwb: 1 issue
+2026-12-26 13:38:57,429 [    INFO] [2/220] sub-CHO-20250122-c1/sub-CHO-20250122-c1_obj-ossgcw_image.nwb: 1 issue
+2026-12-26 13:38:57,505 [    INFO] [3/220] sub-CHO-20250122-c1/sub-CHO-20250122-c1_obj-eg2m7e_image.nwb: 1 issue
+2026-12-26 13:38:57,789 [    INFO] [4/220] sub-CHO-20250228-c3/sub-CHO-20250228-c3_obj-1cdeptj_image.nwb: 1 issue
+2026-12-26 13:38:57,995 [    INFO] [5/220] sub-CHO-20250228-c3/sub-CHO-20250228-c3_obj-1r0s952_image.nwb: 1 issue
+2026-12-26 13:38:58,242 [    INFO] [6/220] sub-CHO-20250228-c3/sub-CHO-20250228-c3_obj-387siz_image.nwb: 1 issue
+2026-12-26 13:38:58,448 [    INFO] [7/220] sub-CHO-20250228-c3/sub-CHO-20250228-c3_obj-1e6mcie_image.nwb: 1 issue
+2026-12-26 13:38:58,489 [    INFO] [8/220] sub-CHO-20250228-c3/sub-CHO-20250228-c3_obj-1h860y4_image.nwb: 1 issue
+2026-12-26 13:39:00,409 [    INFO] [9/220] sub-CHO-20250228-c3/sub-CHO-20250228-c3_obj-1xavvjo_image.nwb: 1 issue
+2026-12-26 13:39:00,616 [    INFO] [10/220] sub-CHO-20250228-c3/sub-CHO-20250228-c3_obj-13p4477_image.nwb: 1 issue
+2026-12-26 13:39:00,832 [    INFO] [11/220] sub-CHO-20250228-c3/sub-CHO-20250228-c3_obj-pqerrw_image.nwb: 1 issue
+2026-12-26 13:39:01,030 [    INFO] [12/220] sub-CHO-20250228-c3/sub-CHO-20250228-c3_obj-e0ogmm_image.nwb: 1 issue
+2026-12-26 13:39:01,072 [    INFO] [13/220] sub-CHO-20250122-c4/sub-CHO-20250122-c4_obj-1d4e9am_image.nwb: 1 issue
+2026-12-26 13:39:01,483 [    INFO] [14/220] sub-CHO-20250122-c4/sub-CHO-20250122-c4_obj-136sbkk_image.nwb: 1 issue
+2026-12-26 13:39:01,648 [    INFO] [15/220] sub-CHO-20250122-c4/sub-CHO-20250122-c4_obj-84b9ub_image.nwb: 1 issue
+2026-12-26 13:39:01,777 [    INFO] [16/220] sub-CHO-20250122-c4/sub-CHO-20250122-c4_obj-1tm0ls4_image.nwb: 1 issue
+2026-12-26 13:39:03,818 [    INFO] [17/220] sub-CHO-20250122-c4/sub-CHO-20250122-c4_obj-u13w3u_image.nwb: 1 issue
+2026-12-26 13:39:03,847 [    INFO] [18/220] sub-CHO-20250122-c4/sub-CHO-20250122-c4_obj-3lhf00_image.nwb: 1 issue
+2026-12-26 13:39:04,091 [    INFO] [19/220] sub-CHO-20250122-c4/sub-CHO-20250122-c4_obj-m8oyu6_image.nwb: 1 issue
+2026-12-26 13:39:04,283 [    INFO] [20/220] sub-CHO-20250122-c4/sub-CHO-20250122-c4_obj-va54uw_image.nwb: 1 issue
+2026-12-26 13:39:04,386 [    INFO] [21/220] sub-CHO-20250122-c4/sub-CHO-20250122-c4_obj-1gcmvrp_image.nwb: 1 issue
+2026-12-26 13:39:04,666 [    INFO] [22/220] sub-CHO-20250122-c4/sub-CHO-20250122-c4_obj-14198ri_image.nwb: 1 issue
+2026-12-26 13:39:04,818 [    INFO] [23/220] sub-CHO-20250122-c4/sub-CHO-20250122-c4_obj-kvu7qc_image.nwb: 1 issue
+2026-12-26 13:39:04,943 [    INFO] [24/220] sub-CHO-20250122-c4/sub-CHO-20250122-c4_obj-9su1p1_image.nwb: 1 issue
+2026-12-26 13:39:07,093 [    INFO] [25/220] sub-CHO-20250122-c4/sub-CHO-20250122-c4_obj-lwram1_image.nwb: 1 issue
+2026-12-26 13:39:07,200 [    INFO] [26/220] sub-CHO-20250122-c4/sub-CHO-20250122-c4_obj-8d5gop_image.nwb: 1 issue
+2026-12-26 13:39:07,373 [    INFO] [27/220] sub-CHO-20250122-c4/sub-CHO-20250122-c4_obj-1p5rvv0_image.nwb: 1 issue
+2026-12-26 13:39:07,520 [    INFO] [28/220] sub-CHO-20250122-c4/sub-CHO-20250122-c4_obj-15rjcg2_image.nwb: 1 issue
+2026-12-26 13:39:07,625 [    INFO] [29/220] sub-CHO-20250122-c4/sub-CHO-20250122-c4_obj-nea0qg_image.nwb: 1 issue
+2026-12-26 13:39:07,958 [    INFO] [30/220] sub-CHO-20250122-c4/sub-CHO-20250122-c4_obj-gfyqhz_image.nwb: 1 issue
+2026-12-26 13:39:08,042 [    INFO] [31/220] sub-CHO-20250122-c4/sub-CHO-20250122-c4_obj-u7jzls_image.nwb: 1 issue
+2026-12-26 13:39:08,078 [    INFO] [32/220] sub-CHO-20250228-c5/sub-CHO-20250228-c5_obj-19xcuai_image.nwb: 1 issue
+2026-12-26 13:39:10,228 [    INFO] [33/220] sub-CHO-20250228-c5/sub-CHO-20250228-c5_obj-1tebx4n_image.nwb: 1 issue
+2026-12-26 13:39:10,608 [    INFO] [34/220] sub-CHO-20250228-c5/sub-CHO-20250228-c5_obj-15q8niy_image.nwb: 1 issue
+2026-12-26 13:39:10,638 [    INFO] [35/220] sub-CHO-20250228-c5/sub-CHO-20250228-c5_obj-2x0iia_image.nwb: 1 issue
+2026-12-26 13:39:10,693 [    INFO] [36/220] sub-CHO-20250228-c5/sub-CHO-20250228-c5_obj-1cchoh4_image.nwb: 1 issue
+2026-12-26 13:39:10,951 [    INFO] [37/220] sub-CHO-20250228-c5/sub-CHO-20250228-c5_obj-14bd5pm_image.nwb: 1 issue
+2026-12-26 13:39:11,018 [    INFO] [38/220] sub-CHO-20250228-c5/sub-CHO-20250228-c5_obj-yijiw7_image.nwb: 1 issue
+2026-12-26 13:39:11,325 [    INFO] [39/220] sub-CHO-20250228-c5/sub-CHO-20250228-c5_obj-17w0gb7_image.nwb: 1 issue
+2026-12-26 13:39:11,410 [    INFO] [40/220] sub-CHO-20250228-c5/sub-CHO-20250228-c5_obj-jzrxe3_image.nwb: 1 issue
+2026-12-26 13:39:13,527 [    INFO] [41/220] sub-CHO-20250228-c5/sub-CHO-20250228-c5_obj-183l40u_image.nwb: 1 issue
+2026-12-26 13:39:13,769 [    INFO] [42/220] sub-CHO-20250122-c2/sub-CHO-20250122-c2_obj-ffscay_image.nwb: 1 issue
+2026-12-26 13:39:13,941 [    INFO] [43/220] sub-CHO-20250122-c2/sub-CHO-20250122-c2_obj-uduc04_image.nwb: 1 issue
+2026-12-26 13:39:14,225 [    INFO] [44/220] sub-CHO-20250122-c2/sub-CHO-20250122-c2_obj-1c086wv_image.nwb: 1 issue
+2026-12-26 13:39:14,283 [    INFO] [45/220] sub-CHO-20250122-c2/sub-CHO-20250122-c2_obj-1bar0l0_image.nwb: 1 issue
+2026-12-26 13:39:14,335 [    INFO] [46/220] sub-CHO-20250122-c2/sub-CHO-20250122-c2_obj-mvwpj6_image.nwb: 1 issue
+2026-12-26 13:39:14,577 [    INFO] [47/220] sub-CHO-20250122-c2/sub-CHO-20250122-c2_obj-68j7r2_image.nwb: 1 issue
+2026-12-26 13:39:14,603 [    INFO] [48/220] sub-CHO-20250122-c2/sub-CHO-20250122-c2_obj-18jvh5p_image.nwb: 1 issue
+2026-12-26 13:39:16,689 [    INFO] [49/220] sub-CHO-20250122-c2/sub-CHO-20250122-c2_obj-1kjaxyy_image.nwb: 1 issue
+2026-12-26 13:39:16,914 [    INFO] [50/220] sub-CHO-20250122-c2/sub-CHO-20250122-c2_obj-bhbbcy_image.nwb: 1 issue
+2026-12-26 13:39:17,193 [    INFO] [51/220] sub-CHO-20250122-c2/sub-CHO-20250122-c2_obj-j5z5i_image.nwb: 1 issue
+2026-12-26 13:39:17,386 [    INFO] [52/220] sub-CHO-20250122-c2/sub-CHO-20250122-c2_obj-7jgcz6_image.nwb: 1 issue
+2026-12-26 13:39:17,423 [    INFO] [53/220] sub-CHO-20250122-c2/sub-CHO-20250122-c2_obj-4431qq_image.nwb: 1 issue
+2026-12-26 13:39:17,618 [    INFO] [54/220] sub-CHO-20250122-c2/sub-CHO-20250122-c2_obj-v9ufoj_image.nwb: 1 issue
+2026-12-26 13:39:17,794 [    INFO] [55/220] sub-CHO-20250122-c2/sub-CHO-20250122-c2_obj-ldvjrt_image.nwb: 1 issue
+2026-12-26 13:39:17,853 [    INFO] [56/220] sub-CHO-20250228-c11/sub-CHO-20250228-c11_obj-2nnuok_image.nwb: 1 issue
+2026-12-26 13:39:19,887 [    INFO] [57/220] sub-CHO-20250228-c11/sub-CHO-20250228-c11_obj-181gp17_image.nwb: 1 issue
+2026-12-26 13:39:20,083 [    INFO] [58/220] sub-CHO-20250228-c11/sub-CHO-20250228-c11_obj-gzyoeq_image.nwb: 1 issue
+2026-12-26 13:39:20,442 [    INFO] [59/220] sub-CHO-20250228-c11/sub-CHO-20250228-c11_obj-x6ym22_image.nwb: 1 issue
+2026-12-26 13:39:20,556 [    INFO] [60/220] sub-CHO-20250228-c11/sub-CHO-20250228-c11_obj-vur8at_image.nwb: 1 issue
+2026-12-26 13:39:20,580 [    INFO] [61/220] sub-CHO-20250228-c11/sub-CHO-20250228-c11_obj-zjicgc_image.nwb: 1 issue
+2026-12-26 13:39:20,787 [    INFO] [62/220] sub-CHO-20250228-c11/sub-CHO-20250228-c11_obj-4y6uf2_image.nwb: 1 issue
+2026-12-26 13:39:21,000 [    INFO] [63/220] sub-CHO-20250228-c11/sub-CHO-20250228-c11_obj-97t5ay_image.nwb: 1 issue
+2026-12-26 13:39:21,071 [    INFO] [64/220] sub-CHO-20250228-c11/sub-CHO-20250228-c11_obj-tfezz7_image.nwb: 1 issue
+2026-12-26 13:39:23,111 [    INFO] [65/220] sub-CHO-20250122-c5/sub-CHO-20250122-c5_obj-14d1zvq_image.nwb: 1 issue
+2026-12-26 13:39:23,348 [    INFO] [66/220] sub-CHO-20250122-c5/sub-CHO-20250122-c5_obj-18xc4l2_image.nwb: 1 issue
+2026-12-26 13:39:23,747 [    INFO] [67/220] sub-CHO-20250122-c5/sub-CHO-20250122-c5_obj-4ffa4t_image.nwb: 1 issue
+2026-12-26 13:39:23,908 [    INFO] [68/220] sub-CHO-20250122-c5/sub-CHO-20250122-c5_obj-1ovi9j2_image.nwb: 1 issue
+2026-12-26 13:39:23,919 [    INFO] [69/220] sub-CHO-20250122-c5/sub-CHO-20250122-c5_obj-1uszhkz_image.nwb: 1 issue
+2026-12-26 13:39:24,195 [    INFO] [70/220] sub-CHO-20250122-c5/sub-CHO-20250122-c5_obj-1x5i51h_image.nwb: 1 issue
+2026-12-26 13:39:24,245 [    INFO] [71/220] sub-CHO-20250122-c5/sub-CHO-20250122-c5_obj-1621vfc_image.nwb: 1 issue
+2026-12-26 13:39:24,419 [    INFO] [72/220] sub-CHO-20250122-c5/sub-CHO-20250122-c5_obj-1imob1e_image.nwb: 1 issue
+2026-12-26 13:39:26,317 [    INFO] [73/220] sub-CHO-20250122-c5/sub-CHO-20250122-c5_obj-1nz86d5_image.nwb: 1 issue
+2026-12-26 13:39:26,529 [    INFO] [74/220] sub-CHO-20250122-c5/sub-CHO-20250122-c5_obj-uzux2b_image.nwb: 1 issue
+2026-12-26 13:39:26,906 [    INFO] [75/220] sub-CHO-20250122-c5/sub-CHO-20250122-c5_obj-p7t9r0_image.nwb: 1 issue
+2026-12-26 13:39:27,175 [    INFO] [76/220] sub-CHO-20250122-c5/sub-CHO-20250122-c5_obj-1kylitz_image.nwb: 1 issue
+2026-12-26 13:39:27,403 [    INFO] [77/220] sub-CHO-20250122-c5/sub-CHO-20250122-c5_obj-105rwje_image.nwb: 1 issue
+2026-12-26 13:39:27,451 [    INFO] [78/220] sub-CHO-20250122-c5/sub-CHO-20250122-c5_obj-125cotb_image.nwb: 1 issue
+2026-12-26 13:39:27,636 [    INFO] [79/220] sub-CHO-20250122-c5/sub-CHO-20250122-c5_obj-4fwmze_image.nwb: 1 issue
+2026-12-26 13:39:27,653 [    INFO] [80/220] sub-CHO-20250122-c5/sub-CHO-20250122-c5_obj-zi2wl8_image.nwb: 1 issue
+2026-12-26 13:39:29,684 [    INFO] [81/220] sub-CHO-20250122-c5/sub-CHO-20250122-c5_obj-1yn5a7r_image.nwb: 1 issue
+2026-12-26 13:39:29,686 [    INFO] [82/220] sub-CHO-20250122-c5/sub-CHO-20250122-c5_obj-1t11fb6_image.nwb: 1 issue
+2026-12-26 13:39:30,191 [    INFO] [83/220] sub-CHO-20250122-c5/sub-CHO-20250122-c5_obj-5xs6p7_image.nwb: 1 issue
+2026-12-26 13:39:30,289 [    INFO] [84/220] sub-CHO-20250228-c10/sub-CHO-20250228-c10_obj-1m6lhe0_image.nwb: 1 issue
+2026-12-26 13:39:30,432 [    INFO] [85/220] sub-CHO-20250228-c10/sub-CHO-20250228-c10_obj-1osuif2_image.nwb: 1 issue
+2026-12-26 13:39:30,690 [    INFO] [86/220] sub-CHO-20250228-c10/sub-CHO-20250228-c10_obj-1mo6k9y_image.nwb: 1 issue
+2026-12-26 13:39:30,957 [    INFO] [87/220] sub-CHO-20250228-c10/sub-CHO-20250228-c10_obj-98km3m_image.nwb: 1 issue
+2026-12-26 13:39:30,991 [    INFO] [88/220] sub-CHO-20250228-c10/sub-CHO-20250228-c10_obj-1om42yy_image.nwb: 1 issue
+2026-12-26 13:39:32,890 [    INFO] [89/220] sub-CHO-20250228-c10/sub-CHO-20250228-c10_obj-2t0itb_image.nwb: 1 issue
+2026-12-26 13:39:33,021 [    INFO] [90/220] sub-CHO-20250228-c10/sub-CHO-20250228-c10_obj-tymejq_image.nwb: 1 issue
+2026-12-26 13:39:33,615 [    INFO] [91/220] sub-CHO-20250228-c10/sub-CHO-20250228-c10_obj-1ezuhoc_image.nwb: 1 issue
+2026-12-26 13:39:33,847 [    INFO] [92/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-1ldgkgl_image.nwb: 1 issue
+2026-12-26 13:39:33,968 [    INFO] [93/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-1vs8z39_image.nwb: 1 issue
+2026-12-26 13:39:34,024 [    INFO] [94/220] sub-CHO-20250228-c10/sub-CHO-20250228-c10_obj-1p7raej_image.nwb: 1 issue
+2026-12-26 13:39:34,288 [    INFO] [95/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-1gvl1a4_image.nwb: 1 issue
+2026-12-26 13:39:34,392 [    INFO] [96/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-tjaqec_image.nwb: 1 issue
+2026-12-26 13:39:36,359 [    INFO] [97/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-16j28vl_image.nwb: 1 issue
+2026-12-26 13:39:36,638 [    INFO] [98/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-rma61i_image.nwb: 1 issue
+2026-12-26 13:39:37,065 [    INFO] [99/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-1b31qou_image.nwb: 1 issue
+2026-12-26 13:39:37,669 [    INFO] [100/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-5n6opr_image.nwb: 1 issue
+2026-12-26 13:39:37,765 [    INFO] [101/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-e617nq_image.nwb: 1 issue
+2026-12-26 13:39:38,028 [    INFO] [102/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-n11xpz_image.nwb: 1 issue
+2026-12-26 13:39:38,035 [    INFO] [103/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-1ofpf0v_image.nwb: 1 issue
+2026-12-26 13:39:38,176 [    INFO] [104/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-191cnxg_image.nwb: 1 issue
+2026-12-26 13:39:39,540 [    INFO] [105/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-8g3iy3_image.nwb: 1 issue
+2026-12-26 13:39:39,857 [    INFO] [106/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-1pmma4f_image.nwb: 1 issue
+2026-12-26 13:39:40,133 [    INFO] [107/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-1io8brs_image.nwb: 1 issue
+2026-12-26 13:39:40,910 [    INFO] [108/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-9c027o_image.nwb: 1 issue
+2026-12-26 13:39:41,014 [    INFO] [109/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-14a4l99_image.nwb: 1 issue
+2026-12-26 13:39:41,238 [    INFO] [110/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-iv5boh_image.nwb: 1 issue
+2026-12-26 13:39:41,594 [    INFO] [111/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-1boitl0_image.nwb: 1 issue
+2026-12-26 13:39:41,594 [    INFO] [112/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-n7dkxy_image.nwb: 1 issue
+2026-12-26 13:39:42,859 [    INFO] [113/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-1u0a1gg_image.nwb: 1 issue
+2026-12-26 13:39:42,983 [    INFO] [114/220] sub-CHO-20250228-c1/sub-CHO-20250228-c1_obj-1ydeakm_image.nwb: 1 issue
+2026-12-26 13:39:43,312 [    INFO] [115/220] sub-CHO-20250228-c2/sub-CHO-20250228-c2_obj-16mjsmj_image.nwb: 1 issue
+2026-12-26 13:39:44,063 [    INFO] [116/220] sub-CHO-20250228-c2/sub-CHO-20250228-c2_obj-10om3qw_image.nwb: 1 issue
+2026-12-26 13:39:44,292 [    INFO] [117/220] sub-CHO-20250228-c2/sub-CHO-20250228-c2_obj-vxi60_image.nwb: 1 issue
+2026-12-26 13:39:44,593 [    INFO] [118/220] sub-CHO-20250228-c2/sub-CHO-20250228-c2_obj-dtpn7j_image.nwb: 1 issue
+2026-12-26 13:39:44,940 [    INFO] [119/220] sub-CHO-20250228-c2/sub-CHO-20250228-c2_obj-5hqpvn_image.nwb: 1 issue
+2026-12-26 13:39:44,989 [    INFO] [120/220] sub-CHO-20250228-c2/sub-CHO-20250228-c2_obj-mho3qz_image.nwb: 1 issue
+2026-12-26 13:39:45,999 [    INFO] [121/220] sub-CHO-20250228-c2/sub-CHO-20250228-c2_obj-1xs8cek_image.nwb: 1 issue
+2026-12-26 13:39:46,211 [    INFO] [122/220] sub-CHO-20250228-c2/sub-CHO-20250228-c2_obj-1d4hf5p_image.nwb: 1 issue
+2026-12-26 13:39:46,497 [    INFO] [123/220] sub-CHO-20250228-c2/sub-CHO-20250228-c2_obj-17yv6yl_image.nwb: 1 issue
+2026-12-26 13:39:47,343 [    INFO] [124/220] sub-CHO-20250228-c4/sub-CHO-20250228-c4_obj-fq4u5s_image.nwb: 1 issue
+2026-12-26 13:39:47,518 [    INFO] [125/220] sub-CHO-20250228-c4/sub-CHO-20250228-c4_obj-n1vctc_image.nwb: 1 issue
+2026-12-26 13:39:47,826 [    INFO] [126/220] sub-CHO-20250228-c4/sub-CHO-20250228-c4_obj-1efogam_image.nwb: 1 issue
+2026-12-26 13:39:48,133 [    INFO] [127/220] sub-CHO-20250228-c4/sub-CHO-20250228-c4_obj-1ickzj9_image.nwb: 1 issue
+2026-12-26 13:39:48,236 [    INFO] [128/220] sub-CHO-20250228-c4/sub-CHO-20250228-c4_obj-1xjxxy2_image.nwb: 1 issue
+2026-12-26 13:39:49,191 [    INFO] [129/220] sub-CHO-20250228-c4/sub-CHO-20250228-c4_obj-1fgbcvy_image.nwb: 1 issue
+2026-12-26 13:39:49,431 [    INFO] [130/220] sub-CHO-20250228-c4/sub-CHO-20250228-c4_obj-vie0iv_image.nwb: 1 issue
+2026-12-26 13:39:49,694 [    INFO] [131/220] sub-CHO-20250228-c4/sub-CHO-20250228-c4_obj-8mvk9l_image.nwb: 1 issue
+2026-12-26 13:39:50,477 [    INFO] [132/220] sub-CHO-20250228-c4/sub-CHO-20250228-c4_obj-4k9fq1_image.nwb: 1 issue
+2026-12-26 13:39:50,736 [    INFO] [133/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-1kpitls_image.nwb: 1 issue
+2026-12-26 13:39:51,178 [    INFO] [134/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-1b85zu9_image.nwb: 1 issue
+2026-12-26 13:39:51,573 [    INFO] [135/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-143wpsv_image.nwb: 1 issue
+2026-12-26 13:39:51,591 [    INFO] [136/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-u71nmy_image.nwb: 1 issue
+2026-12-26 13:39:52,440 [    INFO] [137/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-6o52t5_image.nwb: 1 issue
+2026-12-26 13:39:52,647 [    INFO] [138/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-imh8pg_image.nwb: 1 issue
+2026-12-26 13:39:53,000 [    INFO] [139/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-1f1csl6_image.nwb: 1 issue
+2026-12-26 13:39:53,735 [    INFO] [140/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-8ze3n2_image.nwb: 1 issue
+2026-12-26 13:39:54,065 [    INFO] [141/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-ar9ld8_image.nwb: 1 issue
+2026-12-26 13:39:54,492 [    INFO] [142/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-lbfxko_image.nwb: 1 issue
+2026-12-26 13:39:54,716 [    INFO] [143/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-198uuce_image.nwb: 1 issue
+2026-12-26 13:39:54,978 [    INFO] [144/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-12vjp4h_image.nwb: 1 issue
+2026-12-26 13:39:55,816 [    INFO] [145/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-xmnlnq_image.nwb: 1 issue
+2026-12-26 13:39:55,935 [    INFO] [146/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-13ies6o_image.nwb: 1 issue
+2026-12-26 13:39:56,284 [    INFO] [147/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-1vxzc5h_image.nwb: 1 issue
+2026-12-26 13:39:56,894 [    INFO] [148/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-ysjkyf_image.nwb: 1 issue
+2026-12-26 13:39:57,229 [    INFO] [149/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-x3m956_image.nwb: 1 issue
+2026-12-26 13:39:57,757 [    INFO] [150/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-17oxawm_image.nwb: 1 issue
+2026-12-26 13:39:57,980 [    INFO] [151/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-173mxy4_image.nwb: 1 issue
+2026-12-26 13:39:58,196 [    INFO] [152/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-kty4lz_image.nwb: 1 issue
+2026-12-26 13:39:59,121 [    INFO] [153/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-jp59n8_image.nwb: 1 issue
+2026-12-26 13:39:59,288 [    INFO] [154/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-puw5d_image.nwb: 1 issue
+2026-12-26 13:39:59,584 [    INFO] [155/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-1sk9o3z_image.nwb: 1 issue
+2026-12-26 13:40:00,085 [    INFO] [156/220] sub-CHO-20250122-c3/sub-CHO-20250122-c3_obj-13ckpd8_image.nwb: 1 issue
+2026-12-26 13:40:00,452 [    INFO] [157/220] sub-CHO-20250228-c12/sub-CHO-20250228-c12_obj-zf97x2_image.nwb: 1 issue
+2026-12-26 13:40:01,023 [    INFO] [158/220] sub-CHO-20250228-c12/sub-CHO-20250228-c12_obj-13z47qw_image.nwb: 1 issue
+2026-12-26 13:40:01,164 [    INFO] [159/220] sub-CHO-20250228-c12/sub-CHO-20250228-c12_obj-1jiby0n_image.nwb: 1 issue
+2026-12-26 13:40:01,412 [    INFO] [160/220] sub-CHO-20250228-c12/sub-CHO-20250228-c12_obj-1bz7byv_image.nwb: 1 issue
+2026-12-26 13:40:02,261 [    INFO] [161/220] sub-CHO-20250228-c12/sub-CHO-20250228-c12_obj-o1gugd_image.nwb: 1 issue
+2026-12-26 13:40:02,533 [    INFO] [162/220] sub-CHO-20250228-c12/sub-CHO-20250228-c12_obj-k6rbuu_image.nwb: 1 issue
+2026-12-26 13:40:02,818 [    INFO] [163/220] sub-CHO-20250228-c12/sub-CHO-20250228-c12_obj-m4amyx_image.nwb: 1 issue
+2026-12-26 13:40:03,062 [    INFO] [164/220] sub-CHO-20250228-c12/sub-CHO-20250228-c12_obj-aihff3_image.nwb: 1 issue
+2026-12-26 13:40:03,582 [    INFO] [165/220] sub-CHO-20250228-c12/sub-CHO-20250228-c12_obj-pzrf1y_image.nwb: 1 issue
+2026-12-26 13:40:04,218 [    INFO] [166/220] sub-CHO-20250228-c7/sub-CHO-20250228-c7_obj-cyjlm8_image.nwb: 1 issue
+2026-12-26 13:40:04,407 [    INFO] [167/220] sub-CHO-20250228-c7/sub-CHO-20250228-c7_obj-ce9uz6_image.nwb: 1 issue
+2026-12-26 13:40:04,730 [    INFO] [168/220] sub-CHO-20250228-c7/sub-CHO-20250228-c7_obj-1jmjyzi_image.nwb: 1 issue
+2026-12-26 13:40:05,410 [    INFO] [169/220] sub-CHO-20250228-c7/sub-CHO-20250228-c7_obj-1t783xx_image.nwb: 1 issue
+2026-12-26 13:40:05,918 [    INFO] [170/220] sub-CHO-20250228-c7/sub-CHO-20250228-c7_obj-1y4tjcv_image.nwb: 1 issue
+2026-12-26 13:40:06,106 [    INFO] [171/220] sub-CHO-20250228-c7/sub-CHO-20250228-c7_obj-1t699j5_image.nwb: 1 issue
+2026-12-26 13:40:06,392 [    INFO] [172/220] sub-CHO-20250228-c7/sub-CHO-20250228-c7_obj-1ok1si4_image.nwb: 1 issue
+2026-12-26 13:40:06,615 [    INFO] [173/220] sub-CHO-20250228-c7/sub-CHO-20250228-c7_obj-1mratby_image.nwb: 1 issue
+2026-12-26 13:40:07,233 [    INFO] [174/220] sub-CHO-20250228-c7/sub-CHO-20250228-c7_obj-1qofwn8_image.nwb: 1 issue
+2026-12-26 13:40:07,705 [    INFO] [175/220] sub-CHO-20250228-c14/sub-CHO-20250228-c14_obj-1h0cj7o_image.nwb: 1 issue
+2026-12-26 13:40:07,985 [    INFO] [176/220] sub-CHO-20250228-c14/sub-CHO-20250228-c14_obj-15ccb7h_image.nwb: 1 issue
+2026-12-26 13:40:08,579 [    INFO] [177/220] sub-CHO-20250228-c14/sub-CHO-20250228-c14_obj-1hi5k37_image.nwb: 1 issue
+2026-12-26 13:40:09,094 [    INFO] [178/220] sub-CHO-20250228-c14/sub-CHO-20250228-c14_obj-fsgs2t_image.nwb: 1 issue
+2026-12-26 13:40:09,409 [    INFO] [179/220] sub-CHO-20250228-c14/sub-CHO-20250228-c14_obj-y7ty2h_image.nwb: 1 issue
+2026-12-26 13:40:09,630 [    INFO] [180/220] sub-CHO-20250228-c14/sub-CHO-20250228-c14_obj-1plka72_image.nwb: 1 issue
+2026-12-26 13:40:09,874 [    INFO] [181/220] sub-CHO-20250228-c14/sub-CHO-20250228-c14_obj-1plevlc_image.nwb: 1 issue
+2026-12-26 13:40:10,457 [    INFO] [182/220] sub-CHO-20250228-c14/sub-CHO-20250228-c14_obj-1rw4juj_image.nwb: 1 issue
+2026-12-26 13:40:10,951 [    INFO] [183/220] sub-CHO-20250228-c14/sub-CHO-20250228-c14_obj-15409q6_image.nwb: 1 issue
+2026-12-26 13:40:11,346 [    INFO] [184/220] sub-CHO-20250228-c8/sub-CHO-20250228-c8_obj-1k4jana_image.nwb: 1 issue
+2026-12-26 13:40:11,686 [    INFO] [185/220] sub-CHO-20250228-c8/sub-CHO-20250228-c8_obj-rfh1uc_image.nwb: 1 issue
+2026-12-26 13:40:12,290 [    INFO] [186/220] sub-CHO-20250228-c8/sub-CHO-20250228-c8_obj-wrauif_image.nwb: 1 issue
+2026-12-26 13:40:12,633 [    INFO] [187/220] sub-CHO-20250228-c8/sub-CHO-20250228-c8_obj-1h347du_image.nwb: 1 issue
+2026-12-26 13:40:12,705 [    INFO] [188/220] sub-CHO-20250228-c8/sub-CHO-20250228-c8_obj-hv8k5s_image.nwb: 1 issue
+2026-12-26 13:40:13,081 [    INFO] [189/220] sub-CHO-20250228-c8/sub-CHO-20250228-c8_obj-h63vh7_image.nwb: 1 issue
+2026-12-26 13:40:13,725 [    INFO] [190/220] sub-CHO-20250228-c8/sub-CHO-20250228-c8_obj-394t8n_image.nwb: 1 issue
+2026-12-26 13:40:14,122 [    INFO] [191/220] sub-CHO-20250228-c8/sub-CHO-20250228-c8_obj-8tzbhz_image.nwb: 1 issue
+2026-12-26 13:40:14,558 [    INFO] [192/220] sub-CHO-20250228-c8/sub-CHO-20250228-c8_obj-ziqqwp_image.nwb: 1 issue
+2026-12-26 13:40:14,839 [    INFO] [193/220] sub-CHO-20250228-c6/sub-CHO-20250228-c6_obj-14qal22_image.nwb: 1 issue
+2026-12-26 13:40:15,379 [    INFO] [194/220] sub-CHO-20250228-c6/sub-CHO-20250228-c6_obj-1exkr72_image.nwb: 1 issue
+2026-12-26 13:40:15,846 [    INFO] [195/220] sub-CHO-20250228-c6/sub-CHO-20250228-c6_obj-1xvf1qj_image.nwb: 1 issue
+2026-12-26 13:40:15,948 [    INFO] [196/220] sub-CHO-20250228-c6/sub-CHO-20250228-c6_obj-ik9oa1_image.nwb: 1 issue
+2026-12-26 13:40:16,325 [    INFO] [197/220] sub-CHO-20250228-c6/sub-CHO-20250228-c6_obj-5f22v4_image.nwb: 1 issue
+2026-12-26 13:40:16,753 [    INFO] [198/220] sub-CHO-20250228-c6/sub-CHO-20250228-c6_obj-1imizak_image.nwb: 1 issue
+2026-12-26 13:40:17,276 [    INFO] [199/220] sub-CHO-20250228-c6/sub-CHO-20250228-c6_obj-yomiyf_image.nwb: 1 issue
+2026-12-26 13:40:17,714 [    INFO] [200/220] sub-CHO-20250228-c6/sub-CHO-20250228-c6_obj-ukdzjm_image.nwb: 1 issue
+2026-12-26 13:40:18,148 [    INFO] [201/220] sub-CHO-20250228-c6/sub-CHO-20250228-c6_obj-5botes_image.nwb: 1 issue
+2026-12-26 13:40:18,557 [    INFO] [202/220] sub-CHO-20250228-c9/sub-CHO-20250228-c9_obj-s82gkb_image.nwb: 1 issue
+2026-12-26 13:40:18,949 [    INFO] [203/220] sub-CHO-20250228-c9/sub-CHO-20250228-c9_obj-15m1q6i_image.nwb: 1 issue
+2026-12-26 13:40:19,100 [    INFO] [204/220] sub-CHO-20250228-c9/sub-CHO-20250228-c9_obj-t7r1wj_image.nwb: 1 issue
+2026-12-26 13:40:19,426 [    INFO] [205/220] sub-CHO-20250228-c9/sub-CHO-20250228-c9_obj-3sm8e9_image.nwb: 1 issue
+2026-12-26 13:40:19,963 [    INFO] [206/220] sub-CHO-20250228-c9/sub-CHO-20250228-c9_obj-zhm3c6_image.nwb: 1 issue
+2026-12-26 13:40:20,336 [    INFO] [207/220] sub-CHO-20250228-c9/sub-CHO-20250228-c9_obj-1lk191a_image.nwb: 1 issue
+2026-12-26 13:40:20,960 [    INFO] [208/220] sub-CHO-20250228-c9/sub-CHO-20250228-c9_obj-11hpbr6_image.nwb: 1 issue
+2026-12-26 13:40:21,475 [    INFO] [209/220] sub-CHO-20250228-c9/sub-CHO-20250228-c9_obj-1r7fflj_image.nwb: 1 issue
+2026-12-26 13:40:21,754 [    INFO] [210/220] sub-CHO-20250228-c9/sub-CHO-20250228-c9_obj-ltr3nt_image.nwb: 1 issue
+2026-12-26 13:40:22,213 [    INFO] [211/220] sub-CHO-20250228-c13/sub-CHO-20250228-c13_obj-7su3zh_image.nwb: 1 issue
+2026-12-26 13:40:22,265 [    INFO] [212/220] sub-CHO-20250228-c13/sub-CHO-20250228-c13_obj-1fdyspf_image.nwb: 1 issue
+2026-12-26 13:40:22,480 [    INFO] [213/220] sub-CHO-20250228-c13/sub-CHO-20250228-c13_obj-1w1vkw8_image.nwb: 1 issue
+2026-12-26 13:40:23,090 [    INFO] [214/220] sub-CHO-20250228-c13/sub-CHO-20250228-c13_obj-1jfelaa_image.nwb: 1 issue
+2026-12-26 13:40:23,519 [    INFO] [215/220] sub-CHO-20250228-c13/sub-CHO-20250228-c13_obj-138rb91_image.nwb: 1 issue
+2026-12-26 13:40:24,108 [    INFO] [216/220] sub-CHO-20250228-c13/sub-CHO-20250228-c13_obj-1hd2u47_image.nwb: 1 issue
+2026-12-26 13:40:24,456 [    INFO] [217/220] sub-CHO-20250228-c13/sub-CHO-20250228-c13_obj-46taqn_image.nwb: 1 issue
+2026-12-26 13:40:24,778 [    INFO] [218/220] sub-CHO-20250228-c13/sub-CHO-20250228-c13_obj-1vdwieg_image.nwb: 1 issue
+2026-12-26 13:40:25,124 [    INFO] [219/220] sub-CHO-20250228-c13/sub-CHO-20250228-c13_obj-430kto_image.nwb: 1 issue
+2026-12-26 13:40:25,136 [    INFO] [220/220] sub-CHO-20250228-c13/sub-CHO-20250228-c13_obj-1ebgph7_image.nwb: 1 issue
+2026-12-26 13:40:26,667 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 440
+By severity:
+  WARNING: 220
+  INFO: 220
+By validator:
+  dandi: 220
+  nwbinspector: 220
+By standard:
+  DANDI-LAYOUT: 220
+  N/A: 220
+2026-12-26 13:40:26,669 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.38.41Z-4012.log
+2026-12-26 13:40:27,486 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.40.27Z-52492.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
